@@ -1,0 +1,144 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #E8EAED;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.calculator {
+  width: 340px;
+  background: #F4F5F7; 
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.calculator:hover {
+  transform: translateY(-3px);
+}
+
+.nav-menu {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 22px;
+  color: #555;
+  cursor: pointer;
+  user-select: none;
+}
+
+.nav-menu:hover {
+  color: #222;
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  top: 35px;
+  right: 15px;
+  background: #F9FAFB;
+  border: 1px solid #D1D5DB;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+  width: 200px;
+  z-index: 10;
+}
+
+.submenu div {
+  padding: 10px 15px;
+  cursor: pointer;
+  color: #444;
+  border-bottom: 1px solid #E5E7EB;
+  transition: background 0.2s;
+}
+
+.submenu div:last-child {
+  border-bottom: none;
+}
+
+.submenu div:hover {
+  background-color: #DDE1E6; 
+}
+
+.display {
+  background: #2F3136;
+  color: #E8EAED;
+  font-size: 2rem;
+  text-align: right;
+  padding: 20px;
+  letter-spacing: 1px;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: #F4F5F7;
+}
+
+button {
+  font-size: 1.1rem;
+  padding: 20px;
+  border: 1px solid #D0D3D7;
+  background: #C9CCD1; 
+  color: #111;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #B6B9BE; 
+}
+
+button.operator {
+  background: #6B7280; 
+  color: #fff;
+}
+
+button.operator:hover {
+  background: #4B5563; 
+}
+
+.extra-panel {
+  display: none;
+  background: #ECEDEF;
+  border-top: 1px solid #D1D5DB;
+  padding: 12px;
+  text-align: center;
+  border-bottom-left-radius: 18px;
+  border-bottom-right-radius: 18px;
+}
+
+.extra-panel button {
+  background: #9CA3AF;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin: 5px;
+  transition: background 0.2s;
+}
+
+.extra-panel button:hover {
+  background: #6B7280;
+}
+
+select, input {
+  margin: 5px;
+  padding: 7px;
+  width: 80%;
+  border: 1px solid #D1D5DB;
+  border-radius: 6px;
+  background: #F9FAFB;
+}
+
+select:focus, input:focus {
+  outline: none;
+  border-color: #6B7280;
+}
